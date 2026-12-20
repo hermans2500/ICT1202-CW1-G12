@@ -1,0 +1,14 @@
+Name: KABUGO HERMAN KERON
+Registration number:VU-BSF-2607-4922-DAY
+Role: GROUP LEADER
+What I produced: I created the repository
+                 I also created the initial folders where every group member is going to do their roles 
+                 I organized and monitored the group activities
+                 I added the final tag on the last commit
+                 I prepared the lasted zip
+                 i zipped the final folders and shared it with all the group members 
+- 
+My main commits:292f410831b5a946e0b2e68711bcd81bbb244830
+                163883f7bb7750f9b518709f557c3762e3fe7e67
+- 
+

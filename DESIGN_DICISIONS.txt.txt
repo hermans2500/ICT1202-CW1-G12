@@ -1,0 +1,32 @@
+ICT 1202 - Day Group 12 - Case 32 Version B
+DESIGN DECISION LOG (review and approve these choices as a group)
+
+Decision 1: How to store money amounts
+We chose: int, in whole Uganda shillings.
+We also considered: float.
+Why: The test-data sheet states that all money is in whole UGX, so int avoids unnecessary decimal values.
+
+Decision 2: How to select the package
+We chose: if / else-if / else using package codes 1, 2 and 3.
+We also considered: separate independent if statements.
+Why: Only one package can be selected, so one connected decision is clear and prevents multiple package prices being assigned.
+
+Decision 3: How to calculate extra guests
+We chose: compare the guest count with the included limit and charge only the number above it.
+We also considered: charging for every guest.
+Why: Each package includes a stated number of guests; only guests above that number attract the extra fee.
+
+Decision 4: How to apply the decoration fee
+We chose: charge UGX 500,000 only when decoration is requested for Bronze or Silver.
+We also considered: charging every package when decoration is requested.
+Why: Gold already includes decoration, so its add-on fee must be zero.
+
+Decision 5: How to handle invalid input
+We chose: validate each input immediately and stop before calculating if it is invalid.
+We also considered: calculating first and checking later.
+Why: Invalid package codes, guest counts and decoration answers must not produce a payment slip or total.
+
+Decision 6: How to store rates
+We chose: named #define constants.
+We also considered: typing the numbers directly in calculation statements.
+Why: Named constants make the rates easier to read, check and update without searching through calculations
