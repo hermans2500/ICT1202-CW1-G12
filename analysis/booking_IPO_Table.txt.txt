@@ -1,0 +1,16 @@
+PACKAGE BOOKING SYSTEM
+INPUT-PROCESS-OUTPUT (IPO) TABLE
+The table below shows the inputs, the processes performed on each input, and the outputs produced by the Package Booking System.
+
+INPUT	PROCESS	OUTPUT
+Package category (1, 2, or 3)	Validate package category (1 = Bronze, 2 = Silver, 3 = Gold) and retrieve its base price and included guest limit.	Package name and package price
+Number of guests	Validate guest count (must be an integer and ≤ 500).
+Calculate: Extra guests = max(0, Number of guests − Package guest limit).
+Calculate: Extra guest charge = Extra guests × UGX 8,000.	Extra guests and extra guest charge
+Decoration add-on (1 = Yes, 0 = No)	Validate input (must be 0 or 1).
+If Bronze or Silver: Decoration charge = Decoration add-on × UGX 500,000.
+If Gold: Decoration charge = 0 (free).	Decoration status and decoration charge
+All validated charges	Calculate: Total = Package price + Extra guest charge + Decoration charge.	Total amount payable (in UGX)
+Invalid inputs (if any)	Reject transaction and suppress receipt/total generation.	Rejection message and reason
+
+Note: All monetary amounts are calculated and displayed in Uganda Shillings (UGX).
