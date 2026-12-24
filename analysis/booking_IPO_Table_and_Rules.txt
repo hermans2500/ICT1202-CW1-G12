@@ -13,4 +13,12 @@ If Gold: Decoration charge = 0 (free).	Decoration status and decoration charge
 All validated charges	Calculate: Total = Package price + Extra guest charge + Decoration charge.	Total amount payable (in UGX)
 Invalid inputs (if any)	Reject transaction and suppress receipt/total generation.	Rejection message and reason
 
-Note: All monetary amounts are calculated and displayed in Uganda Shillings (UGX).
+RULES
+All rates and limits must be stored as named constants.
+All values used must be an int. 
+All monetary amounts must be in UGX.
+Package category value must be either 1(Bronze), 2(Silver) or 3(Gold). 
+Number of guests must never exceed 500.
+Decoration addon must either be 1 for yes or 0 for no. 
+Decoration addon fee must apply only to the bronze or silver packages. It is free for the gold package.
+No receipt or total is printed if an error is found, only an error message stating the reason.
